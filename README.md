@@ -2,21 +2,17 @@
 <h3 align="center">💻 Artificial Intelligence | 🤖 Machine Learning</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&size=24&pause=1000&color=00C2FF&center=true&vCenter=true&width=700&lines=Welcome+to+genZadelio;Working+on+AI+Projects+%F0%9F%A4%96;Learning+Something+New+Every+Day+%F0%9F%9A%80;AI+Engineer" />
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&size=24&pause=1000&color=00C2FF&center=true&vCenter=true&width=700&lines=Following+B.Tech+Pathway;Already+Started+Research;Learning+Something+Different;Aiming+Something+Better" />
 </p>
 
 ---
 
 # 💫 About Me
 
-🚀 Passionate about building useful software and exploring Artificial Intelligence.
-
-- 🔭 **Currently Working On:** AI-Based Projects & Web Development
-- 🌱 **Currently Learning:** Data Structures & Algorithms, Full-Stack Development
-- 👯 **Looking to Collaborate On:** Open Source Projects
-- 🤝 **Looking for Help With:** Machine Learning
-- 💬 **Ask Me About:** Java, C++, Python, HTML, CSS & JavaScript
-- ⚡ **Fun Fact:** I love turning ideas into real-world projects.
+- 🔭 **Currently Working On** AI-Based Projects & Web Development
+- 🌱 **Currently Learning** DSA & Full-Stack Development
+- 👯 **Looking to Collaborate On** Machine Learning
+- 💬 **Ask Me About** Java, C++, Python, HTML, CSS & JavaScript
 
 ---
 
@@ -60,5 +56,5 @@
 ---
 
 <h3 align="center">
-⭐ "Dream. Code. Create. Repeat." ⭐
+⭐ "Approach. Code. Perform." ⭐
 </h3>
