@@ -9,10 +9,10 @@
 
 # 💫 About Me
 
-- 🔭 **Currently Working On** AI-Based Projects & Web Development
-- 🌱 **Currently Learning** DSA & Full-Stack Development
-- 👯 **Looking to Collaborate On** Machine Learning
-- 💬 **Ask Me About** Java, C++, Python, HTML, CSS & JavaScript
+- 🔭 *Currently Working On* ***AI-Based Projects & Web Development***
+- 🌱 *Currently Learning* ***DSA & Full-Stack Development***
+- 👯 *Looking to Collaborate On* ***Machine Learning***
+- 💬 *Ask Me About* ***Java, C++, Python, HTML, CSS & JavaScript***
 
 ---
 
@@ -34,12 +34,9 @@
 <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
-<!-- Add LinkedIn -->
-<!--
-<a href="https://linkedin.com/in/yourusername">
+<a href="https://www.linkedin.com/in/adelioghosh">
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
--->
 
 </p>
 
@@ -52,6 +49,12 @@
 ✨ Master Full-Stack Development
 
 ✨ Improve Problem Solving Skills
+
+✨ Improve AI Implementation
+
+✨ Develop JavaScript Core
+
+✨ Master Proper Use of AI Tools
 
 ---
 
